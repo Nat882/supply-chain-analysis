@@ -1,8 +1,10 @@
 # Management findings and action plan
 
-## Status
+## Verified findings
 
-The original project reported R$1.12m in sales linked to late deliveries from filtered category/state segments. That is a historical, superseded calculation, not a validated finding from the revised method. The upgraded pipeline must be run against the original Olist CSVs before numerical findings are published.
+The revised pipeline identified **6,534 late orders** among **96,470 eligible delivered orders**. The on-time delivery rate was **93.2%**, median lead time was **10.2 days**, and sales associated with late orders totalled **R$985,924** (7.46% of eligible item sales). These figures supersede the original filtered-segment estimate. They describe historical Olist orders, not measured losses or Harrods operations.
+
+Among **95,082 orders with complete, valid fulfilment timestamps**, carrier-to-customer transit averaged **27.9 days for late orders** and **8.0 days for on-time orders**. This is a starting point for investigating carrier and route performance, not evidence that a particular carrier or route caused the delay.
 
 ## Decision framework
 

@@ -12,9 +12,30 @@ An operational analytics project using the historical [Olist Brazilian E-Commerc
 4. What sales value is associated with delays, and what could an improvement scenario mean for avoidable costs?
 5. Where reviews are available, how does delivery performance relate to customer satisfaction?
 
-## Results status
+## Results
 
-This revision corrects the original analysis's order-vs-item grain, date comparison, severity and baseline calculations. Previous figures have been retired pending regeneration with the corrected pipeline; no unverified headline results are presented. Run the pipeline below to produce current metrics, charts and the interactive dashboard. See [management findings and decision framework](reports/findings.md).
+The revised pipeline analysed 99,441 source orders. Of these, 96,470 delivered orders met the criteria for the delivery analysis.
+
+| KPI | Result |
+|---|---:|
+| Eligible delivered orders | 96,470 |
+| On-time delivery | 93.2% |
+| Median lead time | 10.2 days |
+| Sales associated with late orders | R$985,924 (7.46% of eligible item sales) |
+
+Sales associated with late orders are not realised losses, refunds or profit. These results supersede the original estimates, which used different order and item counting rules.
+
+## Dashboard preview
+
+### Executive overview
+
+![Streamlit executive overview showing order volume and four headline KPIs](docs/screenshots/executive-overview.jpg)
+
+### Operational performance
+
+![Streamlit operational dashboard comparing the average approval, processing and transit times for late and on-time orders](docs/screenshots/operational-performance.jpg)
+
+Among orders with complete, valid timestamps, average transit time was **27.9 days for late orders versus 8.0 days for on-time orders**. That makes transit a useful place to investigate, but it does not identify what caused the delay. See the [management findings and action plan](reports/findings.md) for the decision framework.
 
 ## Methodology
 
